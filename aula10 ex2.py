@@ -1,0 +1,13 @@
+num = int(input("escolha o numero"))
+for x in range(1,11):
+    print(f'a tabuada é:')
+    print(f'1x{num}={num}')
+    print(f'2x{num}={num*2}')
+    print(f'3x{num}={num*3}')
+    print(f'4x{num}={num*4}')
+    print(f'5x{num}={num*5}')
+    print(f'6x{num}={num*6}')
+    print(f'7x{num}={num*7}')
+    print(f'8x{num}={num*8}')
+    print(f'9x{num}={num*9}')
+    print(f'10x{num}={num*10}')

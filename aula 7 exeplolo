@@ -1,0 +1,8 @@
+nota = 18
+match nota:
+    case 20:
+        print("exelente")
+    case 18:
+        print("muito bom")
+    case _:
+        print("nota não reconhecida")
